@@ -57,6 +57,9 @@ HOL = {
               ("2024-07-07", "national", "Tahun Baru Islam"), ("2024-08-17", "national", "Kemerdekaan RI"),
               ("2024-09-16", "national", "Maulid Nabi"), ("2024-12-25", "national", "Natal"),
               ("2024-12-26", "cuti", "Natal")],
+    # Added by Keppres after the SKB: voting days declared national holidays
+    "K2024": [("2024-02-14", "national", "Pemungutan suara Pemilu 2024"),
+              ("2024-11-27", "national", "Pemungutan suara Pilkada serentak 2024")],
     "S2025": [("2025-01-01", "national", "Tahun Baru Masehi"), ("2025-01-27", "national", "Isra Mikraj"),
               ("2025-01-28", "cuti", "Imlek"), ("2025-01-29", "national", "Imlek"),
               ("2025-03-28", "cuti", "Nyepi"), ("2025-03-29", "national", "Nyepi"),
@@ -90,6 +93,9 @@ HOL_SOURCES = {
               "https://kabar24.bisnis.com/read/20221216/15/1609336/libur-24-kali-ini-daftar-tanggal-merah-dan-cuti-bersama-tahun-2023 ; "
               "https://setkab.go.id/pemerintah-terbitkan-skb-perubahan-libur-nasional-dan-cuti-bersama-2023-2/", "VERIFIED"),
     "S2024": ("SKB 3 Menteri 2024", "https://setkab.go.id/inilah-skb-3-menteri-libur-nasional-dan-cuti-bersama-2024/", "VERIFIED"),
+    "K2024": ("Keppres 10/2024 (14 Feb 2024) and Keppres 33/2024 (27 Nov 2024)",
+              "https://jdih.setkab.go.id/PUUdoc/177137/Salinan_Keppres_Nomor_10_Tahun_2024.pdf ; "
+              "https://peraturan.bpk.go.id/Details/308159/keppres-no-33-tahun-2024", "VERIFIED"),
     "S2025": ("SKB 3 Menteri 2025", "https://www.antaranews.com/berita/4505317/daftar-libur-nasional-dan-cuti-bersama-tahun-2025", "SECONDARY"),
     "S2026": ("SKB 3 Menteri 2026", "https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026", "VERIFIED"),
 }

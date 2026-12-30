@@ -1,0 +1,34 @@
+% data status: EMPIRICAL; Y groups DERIVED (Susenas Mar-2025 DKI mean x BPS group shares; M40 = residual)
+\begin{table}[!t]
+\centering
+\caption{Mean absolute scaled error by mode and forecaster}
+\label{tab:forecast}
+\footnotesize
+\begin{tabular}{llrr}
+\hline
+Mode & Model & development & evaluation \\
+\hline
+LRT Jakarta & gbr\_local & 1.288 & 1.370 \\
+LRT Jakarta & mean4 & 1.314 & 1.375 \\
+LRT Jakarta & naive & 2.298 & 2.431 \\
+LRT Jakarta & rf\_local & 1.016 & 1.204 \\
+LRT Jakarta & rf\_pooled & 1.104 & 1.155 \\
+LRT Jakarta & ridge & 1.066 & 1.357 \\
+LRT Jakarta & snaive & 1.548 & 1.568 \\
+MRT Jakarta & gbr\_local & 0.824 & 0.922 \\
+MRT Jakarta & mean4 & 1.397 & 1.014 \\
+MRT Jakarta & naive & 3.430 & 3.348 \\
+MRT Jakarta & rf\_local & 0.910 & 0.860 \\
+MRT Jakarta & rf\_pooled & 0.922 & 0.887 \\
+MRT Jakarta & ridge & 0.938 & 1.022 \\
+MRT Jakarta & snaive & 1.531 & 1.140 \\
+TransJakarta & gbr\_local & 0.966 & 0.717 \\
+TransJakarta & mean4 & 1.640 & 0.853 \\
+TransJakarta & naive & 4.049 & 4.424 \\
+TransJakarta & rf\_local & 0.858 & 0.728 \\
+TransJakarta & rf\_pooled & 0.823 & 0.699 \\
+TransJakarta & ridge & 0.958 & 0.691 \\
+TransJakarta & snaive & 1.731 & 0.766 \\
+\hline
+\end{tabular}
+\end{table}

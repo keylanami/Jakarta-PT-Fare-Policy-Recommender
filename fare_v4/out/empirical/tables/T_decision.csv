@@ -1,0 +1,19 @@
+Mode,Regime,Baseline,Status,Selected,Oracle,Regret,Q1,Q2,Q3
+LRT Jakarta,current,overall,no admissible alternative to status quo,A0,A0,,0.0,0.0,0.0
+LRT Jakarta,current,daytype,no admissible alternative to status quo,A0,A0,,0.0,0.0,0.0
+LRT Jakarta,reform_0.10,overall,ranked,A0,A0,0.0,0.0,0.0,0.0
+LRT Jakarta,reform_0.10,daytype,ranked,A0,A0,0.0,0.0,0.0,0.0
+LRT Jakarta,reform_0.20,overall,ranked,A0,A0,0.0,0.0,0.0,0.0
+LRT Jakarta,reform_0.20,daytype,ranked,A0,A0,0.0,0.0,0.0,0.0
+MRT Jakarta,current,overall,no admissible alternative to status quo,A0,A0,,0.0,0.0,0.0
+MRT Jakarta,current,daytype,no admissible alternative to status quo,A0,A0,,0.0,0.0,0.0
+MRT Jakarta,reform_0.10,overall,ranked,A0,A0,0.0,0.0,0.0,0.0
+MRT Jakarta,reform_0.10,daytype,ranked,A0,A0,0.0,0.0,0.0,0.0
+MRT Jakarta,reform_0.20,overall,ranked,A0,A0,0.0,0.0,0.0,0.0
+MRT Jakarta,reform_0.20,daytype,ranked,A0,A0,0.0,0.0,0.0,0.0
+TransJakarta,current,overall,no admissible alternative to status quo,A0,A0,,0.0,0.0,0.0
+TransJakarta,current,daytype,no admissible alternative to status quo,A0,A0,,0.0,0.0,0.0
+TransJakarta,reform_0.10,overall,ranked,A0,A0,0.0,0.0,0.0,0.0
+TransJakarta,reform_0.10,daytype,ranked,A0,A0,0.0,0.0,0.0,0.0
+TransJakarta,reform_0.20,overall,ranked,A0,A0,0.0,0.0,0.0,0.0
+TransJakarta,reform_0.20,daytype,ranked,A0,A0,0.0,0.0,0.0,0.0

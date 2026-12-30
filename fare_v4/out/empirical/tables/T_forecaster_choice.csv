@@ -1,0 +1,4 @@
+Mode,Selected forecaster,Development MASE
+LRT Jakarta,rf_local,1.015512419528061
+MRT Jakarta,gbr_local,0.8237728785878634
+TransJakarta,rf_pooled,0.823406389081531

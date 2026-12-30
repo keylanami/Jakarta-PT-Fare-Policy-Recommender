@@ -408,7 +408,7 @@ date,dow,is_weekend,is_national_holiday,is_cuti_bersama,is_nonworking,is_bridge_
 2024-02-11,6,True,False,False,True,False,sunday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
 2024-02-12,0,False,False,False,False,False,weekday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
 2024-02-13,1,False,False,False,False,False,weekday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
-2024-02-14,2,False,False,False,False,False,weekday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
+2024-02-14,2,False,True,False,True,False,holiday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
 2024-02-15,3,False,False,False,False,False,weekday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
 2024-02-16,4,False,False,False,False,False,weekday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
 2024-02-17,5,True,False,False,True,False,saturday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
@@ -695,7 +695,7 @@ date,dow,is_weekend,is_national_holiday,is_cuti_bersama,is_nonworking,is_bridge_
 2024-11-24,6,True,False,False,True,False,sunday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
 2024-11-25,0,False,False,False,False,False,weekday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
 2024-11-26,1,False,False,False,False,False,weekday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
-2024-11-27,2,False,False,False,False,False,weekday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
+2024-11-27,2,False,True,False,True,False,holiday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
 2024-11-28,3,False,False,False,False,False,weekday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
 2024-11-29,4,False,False,False,False,False,weekday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
 2024-11-30,5,True,False,False,True,False,saturday,False,False,,,UNKNOWN,False,False,False,False,False,False,False,False,False,,VERIFIED
