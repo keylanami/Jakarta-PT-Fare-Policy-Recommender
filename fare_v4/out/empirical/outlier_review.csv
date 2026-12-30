@@ -1,0 +1,85 @@
+date,mode,passengers,log_ratio_to_sameday_median,source_file,source_row,outlier_class,note
+2024-02-14,mrt_jakarta,38477.0,-1.1576012893911256,satudata_api_2024_2026.csv,364,genuine_event,Libur Nasional Pemilu 2024 (Keppres No. 10 Tahun 2024)
+2024-02-14,transjakarta,471864.0,-0.8908629339562243,satudata_api_2024_2026.csv,20,genuine_event,Libur Nasional Pemilu 2024 (Keppres No. 10 Tahun 2024)
+2024-03-11,mrt_jakarta,37889.0,-1.1023092479401486,satudata_api_2024_2026.csv,617,genuine_event,holiday / non-working / Idulfitri window
+2024-03-12,mrt_jakarta,52696.0,-0.832374330022559,satudata_api_2024_2026.csv,618,genuine_event,holiday / non-working / Idulfitri window
+2024-03-17,mrt_jakarta,28841.0,-0.7614579198371035,satudata_api_2024_2026.csv,623,genuine_event,holiday / non-working / Idulfitri window
+2024-03-29,mrt_jakarta,45818.0,-1.0059819580464833,satudata_api_2024_2026.csv,635,genuine_event,holiday / non-working / Idulfitri window
+2024-04-08,mrt_jakarta,43426.0,-1.0031328410961664,satudata_api_2024_2026.csv,805,genuine_event,holiday / non-working / Idulfitri window
+2024-04-09,mrt_jakarta,31608.0,-1.3647602147285869,satudata_api_2024_2026.csv,806,genuine_event,holiday / non-working / Idulfitri window
+2024-04-09,transjakarta,495614.0,-0.8615714691163228,satudata_api_2024_2026.csv,458,genuine_event,holiday / non-working / Idulfitri window
+2024-04-10,mrt_jakarta,25586.0,-1.5477188319928672,satudata_api_2024_2026.csv,807,genuine_event,holiday / non-working / Idulfitri window
+2024-04-10,transjakarta,334789.0,-1.2475752745049962,satudata_api_2024_2026.csv,459,genuine_event,holiday / non-working / Idulfitri window
+2024-04-11,mrt_jakarta,45037.0,-0.9965448672679512,satudata_api_2024_2026.csv,808,genuine_event,holiday / non-working / Idulfitri window
+2024-04-11,transjakarta,481280.0,-0.8766260039374935,satudata_api_2024_2026.csv,460,genuine_event,holiday / non-working / Idulfitri window
+2024-04-12,mrt_jakarta,46730.0,-0.9078537855570328,satudata_api_2024_2026.csv,809,genuine_event,holiday / non-working / Idulfitri window
+2024-06-06,mrt_jakarta,157771.0,0.8110863090467157,satudata_api_2024_2026.csv,970,unexplained,no calendar explanation: needs manual check
+2024-06-17,mrt_jakarta,42293.0,-1.0518505437215726,satudata_api_2024_2026.csv,981,genuine_event,holiday / non-working / Idulfitri window
+2024-06-17,transjakarta,424630.0,-1.069726045927044,satudata_api_2024_2026.csv,1112,genuine_event,holiday / non-working / Idulfitri window
+2024-06-22,lrt_jakarta,7257.0,0.8105685619022425,satudata_api_2024_2026.csv,1016,genuine_event,holiday / non-working / Idulfitri window
+2024-06-23,lrt_jakarta,7201.0,0.9505107766253044,satudata_api_2024_2026.csv,1017,genuine_event,holiday / non-working / Idulfitri window
+2024-11-11,transjakarta,125239.0,-2.309698879850764,satudata_api_2024_2026.csv,1954,data_error,"Digit drop: recorded 125239 vs expected 1250239 (diff 1,125,000 matches BPS Nov-2024 monthly gap)"
+2024-11-27,mrt_jakarta,55950.0,-0.902581459431668,satudata_api_2024_2026.csv,2445,genuine_event,Libur Nasional Pilkada Serentak 2024 (Keppres No. 33 Tahun 2024)
+2024-11-27,transjakarta,520376.0,-0.9106114223291492,satudata_api_2024_2026.csv,1970,genuine_event,Libur Nasional Pilkada Serentak 2024 (Keppres No. 33 Tahun 2024)
+2025-01-01,lrt_jakarta,6367.0,0.6948763329203641,satudata_api_2024_2026.csv,2372,genuine_event,holiday / non-working / Idulfitri window
+2025-01-29,mrt_jakarta,51336.0,-1.0006825830348212,satudata_api_2024_2026.csv,2369,genuine_event,holiday / non-working / Idulfitri window
+2025-01-29,transjakarta,568442.0,-0.781523420275892,satudata_api_2024_2026.csv,2276,genuine_event,holiday / non-working / Idulfitri window
+2025-03-01,mrt_jakarta,39592.0,-0.693626960375469,satudata_api_2024_2026.csv,3105,genuine_event,holiday / non-working / Idulfitri window
+2025-03-02,mrt_jakarta,33868.0,-0.7984515944905619,satudata_api_2024_2026.csv,3106,genuine_event,holiday / non-working / Idulfitri window
+2025-03-10,mrt_jakarta,13197.0,-2.300597819985108,satudata_api_2024_2026.csv,3114,data_error,"Digit drop (x10): recorded 13197 vs expected 131970 (diff 118,773 matches BPS Mar-2025 monthly gap)"
+2025-03-28,mrt_jakarta,63278.0,-0.8349449852793104,satudata_api_2024_2026.csv,3132,genuine_event,holiday / non-working / Idulfitri window
+2025-03-31,mrt_jakarta,28940.0,-1.5098351879767868,satudata_api_2024_2026.csv,3135,genuine_event,holiday / non-working / Idulfitri window
+2025-03-31,transjakarta,335530.0,-1.2559579137160497,satudata_api_2024_2026.csv,3042,genuine_event,holiday / non-working / Idulfitri window
+2025-04-01,mrt_jakarta,47176.0,-1.1029764447089911,satudata_api_2024_2026.csv,3663,genuine_event,holiday / non-working / Idulfitri window
+2025-04-01,transjakarta,470704.0,-0.8973365242683777,satudata_api_2024_2026.csv,3004,genuine_event,holiday / non-working / Idulfitri window
+2025-04-02,mrt_jakarta,64173.0,-0.7613356521232469,satudata_api_2024_2026.csv,3664,genuine_event,holiday / non-working / Idulfitri window
+2025-04-02,transjakarta,585309.0,-0.7047317842025853,satudata_api_2024_2026.csv,3005,genuine_event,holiday / non-working / Idulfitri window
+2025-04-24,lrt_jakarta,7013.0,0.8124999632386283,satudata_api_2024_2026.csv,3208,fare_promo,Tarif Rp1 Hari Angkutan Nasional 2025 (24 Apr 2025)
+2025-04-25,mrt_jakarta,147840.0,0.7651957944617498,satudata_api_2024_2026.csv,3687,unexplained,no calendar explanation: needs manual check
+2025-05-13,mrt_jakarta,56054.0,-0.9370394776903253,satudata_api_2024_2026.csv,3380,genuine_event,holiday / non-working / Idulfitri window
+2025-06-06,mrt_jakarta,59599.0,-0.8878217230146365,satudata_api_2024_2026.csv,3972,genuine_event,holiday / non-working / Idulfitri window
+2025-06-06,transjakarta,505003.0,-0.9054072306999074,satudata_api_2024_2026.csv,3497,genuine_event,holiday / non-working / Idulfitri window
+2025-06-22,lrt_jakarta,8345.0,1.0833311993306187,satudata_api_2024_2026.csv,4018,genuine_event,holiday / non-working / Idulfitri window
+2025-07-01,lrt_jakarta,8326.0,0.9099751419569084,satudata_api_2024_2026.csv,3922,unexplained,no calendar explanation: needs manual check
+2025-08-17,lrt_jakarta,7257.0,0.8274465996895942,satudata_api_2024_2026.csv,4312,genuine_event,holiday / non-working / Idulfitri window
+2025-08-30,mrt_jakarta,23460.0,-1.329511986091578,satudata_api_2024_2026.csv,4294,genuine_event,holiday / non-working / Idulfitri window
+2025-08-30,transjakarta,168229.0,-1.732145328417359,satudata_api_2024_2026.csv,3820,genuine_event,holiday / non-working / Idulfitri window
+2025-08-31,mrt_jakarta,31911.0,-0.965237569551984,satudata_api_2024_2026.csv,4295,genuine_event,holiday / non-working / Idulfitri window
+2025-08-31,transjakarta,422696.0,-0.6956257952230982,satudata_api_2024_2026.csv,3821,genuine_event,holiday / non-working / Idulfitri window
+2025-09-01,mrt_jakarta,56783.0,-0.951141178374572,satudata_api_2024_2026.csv,4417,genuine_event,event: E05;
+2025-09-05,mrt_jakarta,75240.0,-0.7282110017805165,satudata_api_2024_2026.csv,4421,genuine_event,holiday / non-working / Idulfitri window
+2025-09-19,lrt_jakarta,7459.0,0.7177124383430036,satudata_api_2024_2026.csv,4465,fare_promo,Tarif Rp1 Hari Perhubungan Nasional 2025 (17 & 19 Sep 2025)
+2025-10-05,lrt_jakarta,7191.0,0.6991448273831207,satudata_api_2024_2026.csv,4665,genuine_event,holiday / non-working / Idulfitri window
+2025-11-06,mrt_jakarta,73519.0,-0.7373156281065337,satudata_api_2024_2026.csv,4849,unexplained,no calendar explanation: needs manual check
+2025-12-10,mrt_jakarta,73843.0,-0.772973188835329,satudata_api_2024_2026.csv,5066,unexplained,no calendar explanation: needs manual check
+2025-12-19,mrt_jakarta,15869.0,-2.370177189706025,satudata_api_2024_2026.csv,5075,unexplained,no calendar explanation: needs manual check
+2026-01-21,lrt_jakarta,1651.0,-0.827019217762997,satudata_api_2024_2026.csv,5464,unexplained,no calendar explanation: needs manual check
+2026-02-17,mrt_jakarta,61493.0,-0.989854475451461,satudata_api_2024_2026.csv,5244,genuine_event,holiday / non-working / Idulfitri window
+2026-02-22,mrt_jakarta,37012.0,-0.8084775549327184,satudata_api_2024_2026.csv,5249,genuine_event,holiday / non-working / Idulfitri window
+2026-03-18,mrt_jakarta,69734.0,-0.8286935814421199,satudata_api_2024_2026.csv,5669,genuine_event,holiday / non-working / Idulfitri window
+2026-03-19,mrt_jakarta,43820.0,-1.303002046310802,satudata_api_2024_2026.csv,5670,genuine_event,holiday / non-working / Idulfitri window
+2026-03-19,transjakarta,600883.0,-0.8089376433258558,satudata_api_2024_2026.csv,5358,genuine_event,holiday / non-working / Idulfitri window
+2026-03-20,mrt_jakarta,43093.0,-1.370771773079135,satudata_api_2024_2026.csv,5671,genuine_event,holiday / non-working / Idulfitri window
+2026-03-20,transjakarta,502663.0,-0.9740178873040092,satudata_api_2024_2026.csv,5359,genuine_event,holiday / non-working / Idulfitri window
+2026-03-24,mrt_jakarta,76196.0,-0.7081400042057541,satudata_api_2024_2026.csv,5675,genuine_event,holiday / non-working / Idulfitri window
+2026-04-03,mrt_jakarta,57228.0,-0.9347774923650438,satudata_api_2024_2026.csv,6011,genuine_event,holiday / non-working / Idulfitri window
+2026-04-24,lrt_jakarta,9320.0,0.9152183457124023,satudata_api_2024_2026.csv,5809,genuine_event,event: E08;
+2026-05-14,mrt_jakarta,63878.0,-0.9426810256876756,satudata_api_2024_2026.csv,6579,genuine_event,holiday / non-working / Idulfitri window
+2026-05-27,mrt_jakarta,60586.0,-0.9828347176973354,satudata_api_2024_2026.csv,6592,genuine_event,holiday / non-working / Idulfitri window
+2026-05-27,transjakarta,533345.0,-0.9840349764475383,satudata_api_2024_2026.csv,6468,genuine_event,holiday / non-working / Idulfitri window
+2026-06-01,mrt_jakarta,63177.0,-0.9178786563923464,satudata_api_2024_2026.csv,6304,genuine_event,holiday / non-working / Idulfitri window
+2026-06-16,mrt_jakarta,75777.0,-0.7691435482156566,satudata_api_2024_2026.csv,6319,genuine_event,holiday / non-working / Idulfitri window
+2026-06-22,lrt_jakarta,9408.0,0.909194372061936,satudata_api_2024_2026.csv,6355,genuine_event,event: E09;
+2026-06-27,lrt_jakarta,11235.0,1.0533249781265102,satudata_api_2024_2026.csv,6360,genuine_event,holiday / non-working / Idulfitri window
+2026-06-28,lrt_jakarta,10832.0,1.215610920085404,satudata_api_2024_2026.csv,6361,genuine_event,holiday / non-working / Idulfitri window
+2026-08-04,mrt_jakarta,78266.0,-0.7695487191559063,satudata_api_2024_2026.csv,6842,unexplained,no calendar explanation: needs manual check
+2026-08-17,lrt_jakarta,10218.0,0.988755145222252,satudata_api_2024_2026.csv,6775,genuine_event,holiday / non-working / Idulfitri window
+2026-08-25,mrt_jakarta,77380.0,-0.7340818593488204,satudata_api_2024_2026.csv,6752,genuine_event,holiday / non-working / Idulfitri window
+2026-09-18,lrt_jakarta,12359.0,1.0171079970618282,satudata_api_2024_2026.csv,7246,genuine_event,LRT Jakarta Phase 1B Velodrome-Manggarai beroperasi untuk umum mulai 17 Sep 2026 (E12)
+2026-09-19,lrt_jakarta,16288.0,1.210110626507864,satudata_api_2024_2026.csv,7247,genuine_event,holiday / non-working / Idulfitri window
+2026-09-20,lrt_jakarta,14382.0,1.4147871207452558,satudata_api_2024_2026.csv,7248,genuine_event,holiday / non-working / Idulfitri window
+2026-09-21,lrt_jakarta,10661.0,0.9814234951359576,satudata_api_2024_2026.csv,7249,genuine_event,LRT Jakarta Phase 1B Velodrome-Manggarai beroperasi untuk umum mulai 17 Sep 2026 (E12)
+2026-09-22,lrt_jakarta,11467.0,1.023377492699487,satudata_api_2024_2026.csv,7250,genuine_event,LRT Jakarta Phase 1B Velodrome-Manggarai beroperasi untuk umum mulai 17 Sep 2026 (E12)
+2026-09-23,lrt_jakarta,11874.0,0.9868548942196258,satudata_api_2024_2026.csv,7251,genuine_event,LRT Jakarta Phase 1B Velodrome-Manggarai beroperasi untuk umum mulai 17 Sep 2026 (E12)
+2026-09-24,lrt_jakarta,8353.0,0.7084680665254821,satudata_api_2024_2026.csv,7252,genuine_event,LRT Jakarta Phase 1B Velodrome-Manggarai beroperasi untuk umum mulai 17 Sep 2026 (E12)
+2026-09-27,lrt_jakarta,8839.0,0.8479957695175867,satudata_api_2024_2026.csv,7255,genuine_event,holiday / non-working / Idulfitri window

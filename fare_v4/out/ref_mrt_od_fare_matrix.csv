@@ -1,0 +1,79 @@
+origin,destination,stations_apart,fare_rp,status,source_url,monotonic_flag
+Lebak Bulus,Fatmawati,1,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Cipete Raya,2,5000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Haji Nawi,3,6000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Blok A,4,7000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Blok M,5,8000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Sisingamangaraja,6,9000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Senayan,7,10000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Istora,8,11000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Bendungan Hilir,9,12000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Setiabudi,10,13000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Dukuh Atas,11,14000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Lebak Bulus,Bundaran HI,12,14000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Cipete Raya,1,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Haji Nawi,2,5000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Blok A,3,6000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Blok M,4,7000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Sisingamangaraja,5,7000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Senayan,6,9000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Istora,7,9000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Bendungan Hilir,8,10000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Setiabudi,9,11000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Dukuh Atas,10,12000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Fatmawati,Bundaran HI,11,13000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Cipete Raya,Haji Nawi,1,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Cipete Raya,Blok A,2,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Cipete Raya,Blok M,3,5000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Cipete Raya,Sisingamangaraja,4,6000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Cipete Raya,Senayan,5,7000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Cipete Raya,Istora,6,8000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Cipete Raya,Bendungan Hilir,7,9000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Cipete Raya,Setiabudi,8,9000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Cipete Raya,Dukuh Atas,9,10000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Cipete Raya,Bundaran HI,10,11000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Haji Nawi,Blok A,1,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Haji Nawi,Blok M,2,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Haji Nawi,Sisingamangaraja,3,5000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Haji Nawi,Senayan,4,6000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Haji Nawi,Istora,5,7000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Haji Nawi,Bendungan Hilir,6,8000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Haji Nawi,Setiabudi,7,8000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Haji Nawi,Dukuh Atas,8,9000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Haji Nawi,Bundaran HI,9,10000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok A,Blok M,1,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok A,Sisingamangaraja,2,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok A,Senayan,3,5000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok A,Istora,4,6000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok A,Bendungan Hilir,5,7000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok A,Setiabudi,6,7000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok A,Dukuh Atas,7,8000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok A,Bundaran HI,8,9000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok M,Sisingamangaraja,1,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok M,Senayan,2,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok M,Istora,3,5000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok M,Bendungan Hilir,4,6000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok M,Setiabudi,5,6000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok M,Dukuh Atas,6,7000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Blok M,Bundaran HI,7,8000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Sisingamangaraja,Senayan,1,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Sisingamangaraja,Istora,2,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Sisingamangaraja,Bendungan Hilir,3,5000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Sisingamangaraja,Setiabudi,4,6000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Sisingamangaraja,Dukuh Atas,5,7000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Sisingamangaraja,Bundaran HI,6,7000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Senayan,Istora,1,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Senayan,Bendungan Hilir,2,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Senayan,Setiabudi,3,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Senayan,Dukuh Atas,4,5000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Senayan,Bundaran HI,5,6000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Istora,Bendungan Hilir,1,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Istora,Setiabudi,2,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Istora,Dukuh Atas,3,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Istora,Bundaran HI,4,5000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Bendungan Hilir,Setiabudi,1,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Bendungan Hilir,Dukuh Atas,2,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Bendungan Hilir,Bundaran HI,3,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Setiabudi,Dukuh Atas,1,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Setiabudi,Bundaran HI,2,4000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False
+Dukuh Atas,Bundaran HI,1,3000,SECONDARY,https://finance.detik.com/berita-ekonomi-bisnis/d-4484133/daftar-lengkap-tarif-mrt-jakarta-antar-stasiun,False

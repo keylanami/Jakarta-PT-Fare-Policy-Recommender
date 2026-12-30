@@ -1,0 +1,3 @@
+source_file,sha256,rows_raw,columns,ingested_at_utc
+Jumlah Penumpang Angkutan Umum yang Terlayani per Hari Tahun 2023.csv,26c29e6e175c90adf5d7ad590e2799f8829f28a75b150b558915d3f319fa3dc2,2555,periode_data|tanggal|jenis_moda|jumlah_penumpang_per_hari,2026-12-30T03:24:00+00:00
+satudata_api_2024_2026.csv,e4a252a81fe1d450d6d62d95e74bbaf69dcdbce2bb23d2e5e52eb63e1ca21a20,7549,periode_data|tanggal|jenis_moda|jumlah_penumpang_per_hari,2026-12-30T03:24:00+00:00

@@ -1,0 +1,7 @@
+mode,fare_product,fare_rp,time_band,valid_from,valid_to,legal_basis,status,note
+transjakarta,flat_regular,3500.0,all other hours,2005-01-01,2026-12-31,SK Gubernur 1912/2005,SECONDARY,valid_from approximate (year of SK); change announced for 2027-01-01
+transjakarta,early_morning,2000.0,05:00-07:00,,,to confirm,SECONDARY,reported 2023 (detik) and 2024 (otodriver); 2025–26 application unconfirmed
+transjakarta,airport_route,15000.0,all,2026-09-01,,Kepgub 685/2026,SECONDARY,Blok M–Soekarno-Hatta route only; outside 2023–2025 window
+mrt_jakarta,distance_od,,all,2019-04-01,,"Pergub 34/2019 Lampiran (fixed OD matrix; range of set fares Rp3,000–14,000)",SECONDARY,Current/historical regime: L_od = U_od = F_od (no adjustment allowed). 78 pairs from detik.com as secondary; JDIH lampiran is an unreadable scan -> verify manually
+lrt_jakarta,flat,5000.0,all,2019-12-01,,Pergub 34/2019,SECONDARY,Phase 1B extension 2026: check whether flat fare retained
+integrated,jaklingko_cap,10000.0,within 180 min,2022-01-01,,Kepgub 733/2022,SECONDARY,"Rp2,500 + Rp250/km, cap Rp10,000; journey-level, out of model scope"

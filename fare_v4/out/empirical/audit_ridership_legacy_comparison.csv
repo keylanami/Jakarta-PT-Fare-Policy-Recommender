@@ -1,0 +1,7 @@
+metric,value
+legacy_dates,243
+reconstructed_dates_primary,1400
+in_both,243
+only_reconstructed,1157
+only_legacy,0
+rows_legacy_parser_would_drop_primary_modes,366

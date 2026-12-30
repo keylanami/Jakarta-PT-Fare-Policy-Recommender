@@ -1,0 +1,10 @@
+source_file,date_pattern,count_pattern,rows
+Jumlah Penumpang Angkutan Umum yang Terlayani per Hari Tahun 2023.csv,empty,empty,62
+Jumlah Penumpang Angkutan Umum yang Terlayani per Hari Tahun 2023.csv,iso_dash,comma_thousands,166
+Jumlah Penumpang Angkutan Umum yang Terlayani per Hari Tahun 2023.csv,iso_dash,empty,4
+Jumlah Penumpang Angkutan Umum yang Terlayani per Hari Tahun 2023.csv,iso_dash,plain_digits,1469
+Jumlah Penumpang Angkutan Umum yang Terlayani per Hari Tahun 2023.csv,iso_space,dot_thousands,138
+Jumlah Penumpang Angkutan Umum yang Terlayani per Hari Tahun 2023.csv,iso_space,empty,17
+Jumlah Penumpang Angkutan Umum yang Terlayani per Hari Tahun 2023.csv,iso_space,plain_digits,699
+satudata_api_2024_2026.csv,iso_dash,comma_thousands,3
+satudata_api_2024_2026.csv,iso_dash,plain_digits,7546

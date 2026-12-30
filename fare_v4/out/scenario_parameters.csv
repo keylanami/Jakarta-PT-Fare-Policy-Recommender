@@ -1,0 +1,29 @@
+parameter,value,unit,basis,kind
+alpha,0.05,dimensionless,policy gain; not estimable,SCENARIO
+alpha,0.1,dimensionless,policy gain; not estimable,SCENARIO
+alpha,0.2,dimensionless,policy gain; not estimable,SCENARIO
+c_up,0.05,fraction of F_ref,A2 upward cap,SCENARIO
+c_down,0.1,fraction of F_ref,A2 downward cap,SCENARIO
+beta_reform_band,0.1,fraction of F_ref,hypothetical reform band,SCENARIO
+beta_reform_band,0.2,fraction of F_ref,hypothetical reform band,SCENARIO
+N_trips_per_month,40.0,trips/person/month,60 Carruthers et al. 2005; 40 Bogotá quota; 44 = 2x22 (arithmetic),SCENARIO
+N_trips_per_month,44.0,trips/person/month,60 Carruthers et al. 2005; 40 Bogotá quota; 44 = 2x22 (arithmetic),SCENARIO
+N_trips_per_month,60.0,trips/person/month,60 Carruthers et al. 2005; 40 Bogotá quota; 44 = 2x22 (arithmetic),SCENARIO
+tau_affordability,0.06,fraction of expenditure,6% Brazil/Gomide; 10% SA White Paper; 15% Litman,SCENARIO
+tau_affordability,0.1,fraction of expenditure,6% Brazil/Gomide; 10% SA White Paper; 15% Litman,SCENARIO
+tau_affordability,0.15,fraction of expenditure,6% Brazil/Gomide; 10% SA White Paper; 15% Litman,SCENARIO
+elasticity,0.0,dimensionless,imported; non-Jakarta,SCENARIO
+elasticity,-0.2,dimensionless,imported; non-Jakarta,SCENARIO
+elasticity,-0.4,dimensionless,imported; non-Jakarta,SCENARIO
+pi_eligible_share,0.1,fraction of paying trips,unobserved,SCENARIO
+pi_eligible_share,0.2,fraction of paying trips,unobserved,SCENARIO
+pi_eligible_share,0.3,fraction of paying trips,unobserved,SCENARIO
+pi_eligible_share,0.4,fraction of paying trips,unobserved,SCENARIO
+theta_b40_coverage,0.25,fraction,unobserved; theta* reported instead,SCENARIO
+theta_b40_coverage,0.5,fraction,unobserved; theta* reported instead,SCENARIO
+theta_b40_coverage,0.75,fraction,unobserved; theta* reported instead,SCENARIO
+theta_b40_coverage,1.0,fraction,unobserved; theta* reported instead,SCENARIO
+data_latency_days,0.0,days,unknown publication lag,SCENARIO
+data_latency_days,1.0,days,unknown publication lag,SCENARIO
+data_latency_days,3.0,days,unknown publication lag,SCENARIO
+mrt_representative_fare,,Rp/trip,see out/mrt_fare_summary.csv,SCENARIO

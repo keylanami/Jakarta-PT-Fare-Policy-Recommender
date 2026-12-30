@@ -1,0 +1,7 @@
+statistic,fare_rp
+min,3000.0
+p25,4000.0
+median,6000.0
+mean_unweighted,6603.0
+p75,8750.0
+max,14000.0
