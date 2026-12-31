@@ -993,7 +993,7 @@ c:\Users\Asus\Jakarta-PT-Fare-Policy-Recommender\fare_v4/src\decision_pipeline.p
 </details>
 
 ~~~text
-weights: {'Q1': np.float64(0.3923824376221883), 'Q2': np.float64(0.4666317641425567), 'Q3': np.float64(0.14098579823525495)} {'status': 'AHP_GROUP', 'CR': np.float64(5.987011652725164e-11), 'n_experts': 4}
+weights: {'Q1': 0.3333333333333333, 'Q2': 0.3333333333333333, 'Q3': 0.3333333333333333} {'status': 'UNIFORM_BASELINE (no AHP panel yet)', 'CR': nan}
 ~~~
 
 <details>

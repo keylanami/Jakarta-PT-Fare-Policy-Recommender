@@ -1,19 +1,19 @@
 mode,regime,baseline,model,status,selected_rule_calibration,oracle_rule_evaluation,agreement,regret_evaluation,evaluation_Q1,evaluation_Q2,evaluation_Q3,evaluation_tier1_pass,entropy_weights_calibration,weight_status,CR
-lrt_jakarta,current,overall,rf_local,no admissible alternative to status quo,A0,A0,True,,0.0,0.0,0.0,True,{},UNIFORM_BASELINE (no AHP panel yet),
-lrt_jakarta,current,daytype,rf_local,no admissible alternative to status quo,A0,A0,True,,0.0,0.0,0.0,True,{},UNIFORM_BASELINE (no AHP panel yet),
-lrt_jakarta,reform_0.10,overall,rf_local,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.08490442478243752, 'Q2': 0.46593863834196814, 'Q3': 0.44915693687559427}",UNIFORM_BASELINE (no AHP panel yet),
-lrt_jakarta,reform_0.10,daytype,rf_local,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.08692515433205977, 'Q2': 0.4723716367606241, 'Q3': 0.44070320890731607}",UNIFORM_BASELINE (no AHP panel yet),
-lrt_jakarta,reform_0.20,overall,rf_local,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.08490442478243752, 'Q2': 0.46593863834196814, 'Q3': 0.44915693687559427}",UNIFORM_BASELINE (no AHP panel yet),
-lrt_jakarta,reform_0.20,daytype,rf_local,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.08789584325611073, 'Q2': 0.4776039786824932, 'Q3': 0.434500178061396}",UNIFORM_BASELINE (no AHP panel yet),
-mrt_jakarta,current,overall,gbr_local,no admissible alternative to status quo,A0,A0,True,,1.3774871211318135e-16,0.0,0.0,True,{},UNIFORM_BASELINE (no AHP panel yet),
-mrt_jakarta,current,daytype,gbr_local,no admissible alternative to status quo,A0,A0,True,,1.3774871211318135e-16,0.0,0.0,True,{},UNIFORM_BASELINE (no AHP panel yet),
-mrt_jakarta,reform_0.10,overall,gbr_local,ranked,A0,A0,True,0.0,1.3774871211318135e-16,0.0,0.0,True,"{'Q1': 0.0767101261729191, 'Q2': 0.45343767738823665, 'Q3': 0.4698521964388443}",UNIFORM_BASELINE (no AHP panel yet),
-mrt_jakarta,reform_0.10,daytype,gbr_local,ranked,A0,A0,True,0.0,1.3774871211318135e-16,0.0,0.0,True,"{'Q1': 0.10709802057824888, 'Q2': 0.4367508706098257, 'Q3': 0.4561511088119254}",UNIFORM_BASELINE (no AHP panel yet),
-mrt_jakarta,reform_0.20,overall,gbr_local,ranked,A0,A0,True,0.0,1.3774871211318135e-16,0.0,0.0,True,"{'Q1': 0.0767101261729191, 'Q2': 0.45343767738823665, 'Q3': 0.4698521964388443}",UNIFORM_BASELINE (no AHP panel yet),
-mrt_jakarta,reform_0.20,daytype,gbr_local,ranked,A0,A0,True,0.0,1.3774871211318135e-16,0.0,0.0,True,"{'Q1': 0.10709802057824888, 'Q2': 0.4367508706098257, 'Q3': 0.4561511088119254}",UNIFORM_BASELINE (no AHP panel yet),
-transjakarta,current,overall,rf_pooled,no admissible alternative to status quo,A0,A0,True,,0.0,0.0,0.0,True,{},UNIFORM_BASELINE (no AHP panel yet),
-transjakarta,current,daytype,rf_pooled,no admissible alternative to status quo,A0,A0,True,,0.0,0.0,0.0,True,{},UNIFORM_BASELINE (no AHP panel yet),
-transjakarta,reform_0.10,overall,rf_pooled,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.11076516718762637, 'Q2': 0.43326365329781613, 'Q3': 0.45597117951455757}",UNIFORM_BASELINE (no AHP panel yet),
-transjakarta,reform_0.10,daytype,rf_pooled,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.1070102296340469, 'Q2': 0.43245698783352027, 'Q3': 0.4605327825324328}",UNIFORM_BASELINE (no AHP panel yet),
-transjakarta,reform_0.20,overall,rf_pooled,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.11076516718762637, 'Q2': 0.43326365329781613, 'Q3': 0.45597117951455757}",UNIFORM_BASELINE (no AHP panel yet),
-transjakarta,reform_0.20,daytype,rf_pooled,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.1070102296340469, 'Q2': 0.43245698783352027, 'Q3': 0.4605327825324328}",UNIFORM_BASELINE (no AHP panel yet),
+lrt_jakarta,current,overall,rf_local,no admissible alternative to status quo,A0,A0,True,,0.0,0.0,0.0,True,{},AHP_GROUP,-3.8283552573281263e-16
+lrt_jakarta,current,daytype,rf_local,no admissible alternative to status quo,A0,A0,True,,0.0,0.0,0.0,True,{},AHP_GROUP,-3.8283552573281263e-16
+lrt_jakarta,reform_0.10,overall,rf_local,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.08490442478243752, 'Q2': 0.46593863834196814, 'Q3': 0.44915693687559427}",AHP_GROUP,-3.8283552573281263e-16
+lrt_jakarta,reform_0.10,daytype,rf_local,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.08692515433205977, 'Q2': 0.4723716367606241, 'Q3': 0.44070320890731607}",AHP_GROUP,-3.8283552573281263e-16
+lrt_jakarta,reform_0.20,overall,rf_local,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.08490442478243752, 'Q2': 0.46593863834196814, 'Q3': 0.44915693687559427}",AHP_GROUP,-3.8283552573281263e-16
+lrt_jakarta,reform_0.20,daytype,rf_local,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.08789584325611073, 'Q2': 0.4776039786824932, 'Q3': 0.434500178061396}",AHP_GROUP,-3.8283552573281263e-16
+mrt_jakarta,current,overall,gbr_local,no admissible alternative to status quo,A0,A0,True,,1.3774871211318135e-16,0.0,0.0,True,{},AHP_GROUP,-3.8283552573281263e-16
+mrt_jakarta,current,daytype,gbr_local,no admissible alternative to status quo,A0,A0,True,,1.3774871211318135e-16,0.0,0.0,True,{},AHP_GROUP,-3.8283552573281263e-16
+mrt_jakarta,reform_0.10,overall,gbr_local,ranked,A0,A0,True,0.0,1.3774871211318135e-16,0.0,0.0,True,"{'Q1': 0.0767101261729191, 'Q2': 0.45343767738823665, 'Q3': 0.4698521964388443}",AHP_GROUP,-3.8283552573281263e-16
+mrt_jakarta,reform_0.10,daytype,gbr_local,ranked,A0,A0,True,0.0,1.3774871211318135e-16,0.0,0.0,True,"{'Q1': 0.10709802057824888, 'Q2': 0.4367508706098257, 'Q3': 0.4561511088119254}",AHP_GROUP,-3.8283552573281263e-16
+mrt_jakarta,reform_0.20,overall,gbr_local,ranked,A0,A0,True,0.0,1.3774871211318135e-16,0.0,0.0,True,"{'Q1': 0.0767101261729191, 'Q2': 0.45343767738823665, 'Q3': 0.4698521964388443}",AHP_GROUP,-3.8283552573281263e-16
+mrt_jakarta,reform_0.20,daytype,gbr_local,ranked,A0,A0,True,0.0,1.3774871211318135e-16,0.0,0.0,True,"{'Q1': 0.10709802057824888, 'Q2': 0.4367508706098257, 'Q3': 0.4561511088119254}",AHP_GROUP,-3.8283552573281263e-16
+transjakarta,current,overall,rf_pooled,no admissible alternative to status quo,A0,A0,True,,0.0,0.0,0.0,True,{},AHP_GROUP,-3.8283552573281263e-16
+transjakarta,current,daytype,rf_pooled,no admissible alternative to status quo,A0,A0,True,,0.0,0.0,0.0,True,{},AHP_GROUP,-3.8283552573281263e-16
+transjakarta,reform_0.10,overall,rf_pooled,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.11076516718762637, 'Q2': 0.43326365329781613, 'Q3': 0.45597117951455757}",AHP_GROUP,-3.8283552573281263e-16
+transjakarta,reform_0.10,daytype,rf_pooled,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.1070102296340469, 'Q2': 0.43245698783352027, 'Q3': 0.4605327825324328}",AHP_GROUP,-3.8283552573281263e-16
+transjakarta,reform_0.20,overall,rf_pooled,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.11076516718762637, 'Q2': 0.43326365329781613, 'Q3': 0.45597117951455757}",AHP_GROUP,-3.8283552573281263e-16
+transjakarta,reform_0.20,daytype,rf_pooled,ranked,A0,A0,True,0.0,0.0,0.0,0.0,True,"{'Q1': 0.1070102296340469, 'Q2': 0.43245698783352027, 'Q3': 0.4605327825324328}",AHP_GROUP,-3.8283552573281263e-16
